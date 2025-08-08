@@ -1,0 +1,111 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+     justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    background-image: url(img.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    background-image: linear-gradient(to right,rgba(20, 157, 192, 0.688),white);
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    width: 80vw;
+}
+h1{
+    font-size: 60px;
+    font-weight: 700;
+    text-align: center;
+    color: black;
+    letter-spacing: 3px;
+}
+ul{
+    display: flex;
+    margin: 0;
+    padding: 10px;
+    list-style: none;
+    gap: 12px;
+}
+li{
+    margin: 10px;
+}
+a.item{
+    text-decoration: none;
+    color: rgb(14, 10, 228);
+    text-transform: capitalize;
+    gap: 10px;
+}
+#ico{
+    font-size: 32px;
+    font-weight: 700;
+    border-radius: 22px;  
+}
+#ico:hover{
+    cursor: pointer;
+    scale: 1.1;
+    transition: .5s;
+    transform: translate(5px 10px);
+}
+.item:hover{
+    cursor: pointer;
+    scale: 1.1;
+    transition: .5s;
+    transform: translate(5px 10px);
+}
+h1 span{
+        display: inline-block;
+    color: rgba(0, 0, 0, 0.66);
+    filter: blur(.5px);
+    letter-spacing: 15px;
+    animation-name: motion;
+    animation-duration: 1.5s;
+    animation-iteration-count: infinite;
+     animation-fill-mode: both;
+}
+h1 span:nth-child(1){
+    animation-delay: 0.1s
+}
+h1 span:nth-child(2){
+    animation-delay: 0.2s
+}
+h1 span:nth-child(3){
+    animation-delay: 0.3s
+}
+h1 span:nth-child(4){
+    animation-delay: 0.4s
+}
+h1 span:nth-child(5){
+    animation-delay: 0.5s
+}
+h1 span:nth-child(6){
+    animation-delay: 0.6s
+}
+h1 span:nth-child(7){
+    animation-delay: 0.7s
+}
+h1 span:nth-child(8){
+    animation-delay: 0.8s
+}
+@keyframes motion{
+    0%{
+      transform: translateY(0);
+    }
+    50%{
+    transform: translateY(-20px);
+    }
+    100%{
+        transform: translateY(0);
+    }
+}
+
